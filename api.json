@@ -3,7 +3,7 @@
   "release_date": "November 22, 2026",
   "changelog": "https://core.telegram.org/bots/api#recent-changes",
   "source": "https://core.telegram.org/bots/api",
-  "source_sha256": "984ae3dde74fe4b45e9318e74e30215b26f4db38dba53c6378aca80d19712d94",
+  "source_sha256": "1916228a1895bc82dac3cca79472d467240258fb979b4818a38e8efcf74f3a5d",
   "aliases": {
     "methods": {},
     "types": {}
